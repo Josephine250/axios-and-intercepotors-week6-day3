@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Login (fake)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body class="grid min-h-screen place-items-center bg-slate-50">
+    <div class="rounded-lg bg-white p-8 text-center shadow">
+      <h1 class="mb-2 text-xl font-bold">Please log in</h1>
+      <p class="mb-4 text-slate-600">Your session has expired. (This is a fake login page.)</p>
+      <button id="login" class="rounded bg-blue-600 px-4 py-2 text-white hover:bg-blue-700">
+        log in
+      </button>
+    </div>
+    <script>
+      document.getElementById("login").addEventListener("click", () => {
+        localStorage.setItem("token", "fake-token-123")
+        location.assign("/")
+      })
+    </script>
+  </body>
+</html>
